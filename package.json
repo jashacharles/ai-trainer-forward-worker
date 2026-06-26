@@ -1,0 +1,33 @@
+{
+  "name": "ai-trainer-forward-worker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jashacharles/ai-trainer-forward-worker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jashacharles/ai-trainer-forward-worker/issues"
+  },
+  "homepage": "https://github.com/jashacharles/ai-trainer-forward-worker#readme",
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.1075.0",
+    "dotenv": "^17.4.2",
+    "sqs-consumer": "^15.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
